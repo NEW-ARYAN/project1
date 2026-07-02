@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Homes</title>
+  <link rel="stylesheet" href="/homes.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <button onclick="location.href='/home'">Home</button>
+      <button onclick="location.href='/'">Add Home</button>
+      <button onclick="location.href='/favorites'">Favorite</button>
+      <button onclick="location.href='/home'">Return</button>
+    </nav>
+  </header>
+
+  <h1>My Favorite Homes</h1>
+
+<% if (registerHome.length == 0) { %>
+  <p>No favorites yet.</p>
+<% } else { %>
+  <% registerHome.forEach(home => { %>
+    <div>
+      <h2><%= home.houseName %></h2>
+      <p>Price: <%= home.price %></p>
+      <p>Location: <%= home.location %></p>
+      <p>Rating: <%= home.rating %></p>
+      <img src="<%= home.photoUrl %>" alt="Home Photo" width="200">
+    </div>
+  <% }) %>
+<% } %>
+  </div>
+</body>
+</html>
+
+
+
+

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title><%= house.houseName %> | House Details</title>
+  <link rel="stylesheet" href="/detail.css">
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <img src="<%= house.photoUrl %>" alt="House image" class="house-image">
+      <div class="info">
+        <h2><%= house.houseName %></h2>
+        <p><strong>Price:</strong> ₹<%= house.price %></p>
+        <p><strong>Location:</strong> <%= house.location %></p>
+        <p><strong>Rating:</strong> ⭐ <%= house.rating %>/5</p>
+      </div>
+    </div>
+    <button onclick="window.history.back()" class="back-button">← Back</button>
+  </div>
+
+ <%- include('./partials/fav') %>
+</body>
+</html>
+
+
+
